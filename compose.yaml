@@ -1,0 +1,11 @@
+services:
+  relovio:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:8000}
+    volumes:
+      - relovio-data:/srv/backend/data
+volumes:
+  relovio-data:
