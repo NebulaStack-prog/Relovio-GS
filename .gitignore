@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.sqlite3*
+*.db*
+moving_data.json
+backend/data/
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
